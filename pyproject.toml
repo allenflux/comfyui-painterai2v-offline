@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-painterai2v-offline"
+description = "Offline-ready, memory-guarded repackaging of ComfyUI-PainterAI2V with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "1.0.1"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-painterai2v-offline"
+Upstream = "https://github.com/princepainter/ComfyUI-PainterAI2V.git"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "ComfyUI-PainterAI2V (Offline)"
+Icon = ""
